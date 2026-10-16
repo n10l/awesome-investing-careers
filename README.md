@@ -8,12 +8,14 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 12 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 16 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
 - [Venture Capital](#venture-capital)
 - [Private Equity](#private-equity)
+- [Hedge Funds & Public Markets](#hedge-funds--public-markets)
+- [Quant & Trading](#quant--trading)
 
 ## Venture Capital
 
@@ -38,6 +40,37 @@
 - [ILPA Industry Guidance](https://ilpa.org/industry-guidance/) - LP-side principles, reporting templates and model documents that shape PE fund terms.
 - [Search Funds (Stanford GSB)](https://www.gsb.stanford.edu/experience/about/centers-institutes/ghces/research/search-funds) - Primer and research on search funds, a PE-adjacent path to buying and running a small company.
 - [Leveraged Buyouts and Private Equity](https://www.aeaweb.org/articles?id=10.1257/jep.23.1.121) - Kaplan and Strömberg's open-access JEP paper on buyout mechanics, value creation and returns.
+
+## Hedge Funds & Public Markets
+
+- [Berkshire Hathaway Shareholder Letters](https://www.berkshirehathaway.com/letters/letters.html) - Warren Buffett's annual letters since 1977 on capital allocation, insurance float and valuation.
+- [Oaktree Memos](https://www.oaktreecapital.com/insights/memos) - Howard Marks's memos on market cycles, risk, credit and investor psychology.
+- [Hedge Funds (Mergers & Inquisitions)](https://mergersandinquisitions.com/hedge-funds/) - Overview of strategies, analyst recruiting, stock pitches, careers and pay at hedge funds.
+- [Equity Research Careers (Mergers & Inquisitions)](https://mergersandinquisitions.com/equity-research/) - Sell-side research roles, daily work, salaries, recruiting and exits to the buy side.
+- [Economic Principles](https://www.economicprinciples.org/) - Ray Dalio's free videos and writing on debt cycles, world order and how the economic machine works.
+- [AQR Research](https://www.aqr.com/Insights/Research) - Free papers on factor investing, value, momentum, trend following and portfolio construction.
+- [GMO Research Library](https://www.gmo.com/americas/research-library/) - Asset class forecasts, quarterly letters and white papers from Jeremy Grantham's firm.
+- [CFA Institute Research Foundation](https://rpc.cfainstitute.org/research-foundation) - Free monographs, briefs and books on investment management topics.
+- [How to Read a 10-K/10-Q (Investor.gov)](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read) - SEC guide to the sections of annual and quarterly reports, from risk factors to MD&A.
+
+## Quant & Trading
+
+<p align="center"><sub><b>⭐ Start here</b></sub></p>
+
+<p align="center">
+	<a href="https://github.com/QuantConnect/Lean"><img src="https://opengraph.githubassets.com/awesome/QuantConnect/Lean" width="32%" alt="QuantConnect/Lean: Algorithmic trading engine in C# and Python for research, backtesting and live trading."></a>
+	<a href="https://github.com/lballabio/QuantLib"><img src="https://opengraph.githubassets.com/awesome/lballabio/QuantLib" width="32%" alt="lballabio/QuantLib: Free C++ library for pricing derivatives, yield curves and risk, also used via Python bindings."></a>
+	<a href="https://github.com/microsoft/qlib"><img src="https://opengraph.githubassets.com/awesome/microsoft/qlib" width="32%" alt="microsoft/qlib: Microsoft's AI-oriented quant research platform covering data, models, backtests and execution."></a>
+</p>
+
+- [NautilusTrader](https://github.com/nautechsystems/nautilus_trader) - Rust-native, event-driven trading engine with a Python API for backtesting and live deployment.
+- [Machine Learning for Trading](https://github.com/stefan-jansen/machine-learning-for-trading) - Code for Stefan Jansen's book (3rd edition) on ML strategies from data sourcing to live execution.
+- [vectorbt](https://github.com/polakowo/vectorbt) - Vectorized backtesting and portfolio analytics library built on Pandas, NumPy and Numba.
+- [GS Quant](https://github.com/goldmansachs/gs-quant) - Goldman Sachs' Python toolkit for quantitative finance, pricing and risk analytics.
+- [Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) - Python portfolio optimization library with mean-risk, risk parity and hierarchical models.
+- [Awesome Quant](https://github.com/wilsonfreitas/awesome-quant) - Curated list of quant finance libraries, data sources and resources across languages.
+- [WorldQuant BRAIN](https://www.worldquant.com/brain/) - Free platform for building and simulating alphas; top users can become research consultants.
+- [Jane Street Puzzles](https://www.janestreet.com/puzzles/) - Math and logic puzzles posted every month or two by the trading firm; good quant interview practice.
 
 ## Contributing
 
