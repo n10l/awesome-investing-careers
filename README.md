@@ -8,7 +8,7 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 16 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 18 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -16,6 +16,8 @@
 - [Private Equity](#private-equity)
 - [Hedge Funds & Public Markets](#hedge-funds--public-markets)
 - [Quant & Trading](#quant--trading)
+- [Angel Investing](#angel-investing)
+- [Investment Banking](#investment-banking)
 
 ## Venture Capital
 
@@ -71,6 +73,23 @@
 - [Awesome Quant](https://github.com/wilsonfreitas/awesome-quant) - Curated list of quant finance libraries, data sources and resources across languages.
 - [WorldQuant BRAIN](https://www.worldquant.com/brain/) - Free platform for building and simulating alphas; top users can become research consultants.
 - [Jane Street Puzzles](https://www.janestreet.com/puzzles/) - Math and logic puzzles posted every month or two by the trading firm; good quant interview practice.
+
+## Angel Investing
+
+- [How to Be an Angel Investor](https://paulgraham.com/angelinvesting.html) - Paul Graham's essay on deal flow, picking founders, valuations and the economics of angel investing.
+- [AngelList Education Center](https://www.angellist.com/learn) - Explainers on angel investing, fund economics, taxes, term sheets and metrics such as TVPI.
+- [Early Stage Investing Resources (Angel Capital Association)](https://angelcapitalassociation.org/early-stage-investing-resources/) - Curated research, data sources and guides for angel investors from the US angel group association.
+- [Accredited Investors (SEC)](https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors) - Official US income, net-worth and license tests that decide who can invest in private offerings.
+- [LVX](https://lvxventures.com/) - Indian angel investing platform, formerly LetsVenture, for startup deals, syndicates and funds.
+- [iSAFE (100X.VC)](https://www.100x.vc/isafe) - India-specific SAFE notes with downloadable templates and FAQs for early-stage rounds.
+
+## Investment Banking
+
+- [Investment Banking Recruitment Guide (Mergers & Inquisitions)](https://mergersandinquisitions.com/investment-banking/recruitment/) - Full IB recruiting process from networking and resumes to internships, interviews and offers.
+- [Investment Banking Interview Questions & Answers (Mergers & Inquisitions)](https://mergersandinquisitions.com/investment-banking-interview-questions-and-answers/) - Fit, accounting, valuation, DCF, M&A and LBO questions with model answers.
+- [Forage](https://www.theforage.com/simulations) - Free virtual job simulations from banks and finance firms built around real analyst tasks.
+- [Macabacus Learn](https://macabacus.com/learn) - Free interactive lessons and Excel templates for M&A, LBO and operating models.
+- [M&A Report 2026 (Bain & Company)](https://www.bain.com/insights/topics/m-and-a-report/) - Free annual analysis of global M&A volumes, deal themes and sector outlooks.
 
 ## Contributing
 
