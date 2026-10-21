@@ -8,7 +8,7 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 18 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 21 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -18,6 +18,7 @@
 - [Quant & Trading](#quant--trading)
 - [Angel Investing](#angel-investing)
 - [Investment Banking](#investment-banking)
+- [Financial Modeling & Valuation](#financial-modeling--valuation)
 
 ## Venture Capital
 
@@ -90,6 +91,16 @@
 - [Forage](https://www.theforage.com/simulations) - Free virtual job simulations from banks and finance firms built around real analyst tasks.
 - [Macabacus Learn](https://macabacus.com/learn) - Free interactive lessons and Excel templates for M&A, LBO and operating models.
 - [M&A Report 2026 (Bain & Company)](https://www.bain.com/insights/topics/m-and-a-report/) - Free annual analysis of global M&A volumes, deal themes and sector outlooks.
+
+## Financial Modeling & Valuation
+
+- [Damodaran Online](https://pages.stern.nyu.edu/~adamodar/) - Aswath Damodaran's free hub of NYU valuation and corporate finance classes, data and spreadsheets.
+- [Valuation Class Webcasts (NYU Stern)](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/webcasteqspr25.htm) - Free 26-session NYU valuation course with lecture videos, slides and spreadsheets.
+- [Damodaran Data Sets](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/data.html) - Annually updated industry data on betas, cost of capital, margins and multiples by region.
+- [Musings on Markets](https://aswathdamodaran.blogspot.com/) - Damodaran's blog applying valuation to markets, companies and current events.
+- [LBO Modeling Test (Mergers & Inquisitions)](https://mergersandinquisitions.com/lbo-modeling-test/) - Worked LBO modeling test with Excel files and video, as used in PE recruiting.
+- [FAST Standard](https://fast-standard.org/) - Free rules for building flexible, appropriate, structured and transparent spreadsheet models.
+- [Financial Modeling World Cup](https://fmworldcup.com/) - Excel modeling competition with real-life case studies, rankings and sample cases for practice.
 
 ## Contributing
 
