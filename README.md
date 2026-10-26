@@ -8,7 +8,7 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 21 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 26 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -19,6 +19,8 @@
 - [Angel Investing](#angel-investing)
 - [Investment Banking](#investment-banking)
 - [Financial Modeling & Valuation](#financial-modeling--valuation)
+- [Startup Fundamentals for Investors](#startup-fundamentals-for-investors)
+- [Data & Research Tools](#data--research-tools)
 
 ## Venture Capital
 
@@ -101,6 +103,41 @@
 - [LBO Modeling Test (Mergers & Inquisitions)](https://mergersandinquisitions.com/lbo-modeling-test/) - Worked LBO modeling test with Excel files and video, as used in PE recruiting.
 - [FAST Standard](https://fast-standard.org/) - Free rules for building flexible, appropriate, structured and transparent spreadsheet models.
 - [Financial Modeling World Cup](https://fmworldcup.com/) - Excel modeling competition with real-life case studies, rankings and sample cases for practice.
+
+## Startup Fundamentals for Investors
+
+- [YC Startup Library](https://www.ycombinator.com/library) - Free essays, videos and guides from Y Combinator on fundraising, growth and company building.
+- [Y Combinator SAFE](https://www.ycombinator.com/safe) - Open-source standard agreement and user guide for early-stage fundraising, with downloadable forms.
+- [NVCA Model Legal Documents](https://nvca.org/model-legal-documents/) - Industry-standard VC term sheet, stock purchase, charter and investor rights templates.
+- [Cooley GO](https://www.cooleygo.com/) - Law firm guides and free documents on formation, financing, equity and term sheets.
+- [16 Startup Metrics (a16z)](https://a16z.com/16-startup-metrics/) - Definitions of bookings, ARR, CAC, churn, burn and other metrics investors scrutinize.
+- [Writing a Business Plan (Sequoia)](https://sequoiacap.com/article/writing-a-business-plan) - Classic outline of what a startup pitch should cover, from problem and market to business model.
+- [Paul Graham Essays](https://paulgraham.com/articles.html) - Essays on startups, fundraising, growth and founders from Y Combinator's co-founder.
+- [OptionPlan (Index Ventures)](https://www.indexventures.com/optionplan/) - Guide and tool for sizing employee stock option grants across the US and Europe.
+- [First Round Review](https://review.firstround.com/) - In-depth operator interviews on hiring, product, sales and management from First Round Capital.
+- [Startup Playbook](https://playbook.samaltman.com/) - Sam Altman's concise guide to ideas, teams, products, execution and growth.
+
+## Data & Research Tools
+
+<p align="center"><sub><b>⭐ Start here</b></sub></p>
+
+<p align="center">
+	<a href="https://github.com/openbq-org/OpenBB"><img src="https://opengraph.githubassets.com/awesome/openbq-org/OpenBB" width="32%" alt="openbq-org/OpenBB: Platform exposing financial data to Python, Excel, MCP servers and REST APIs."></a>
+	<a href="https://github.com/dgunning/edgartools"><img src="https://opengraph.githubassets.com/awesome/dgunning/edgartools" width="32%" alt="dgunning/edgartools: Python library for SEC filings, XBRL financials, insider trades and 13F holdings."></a>
+	<a href="https://github.com/ranaroussi/yfinance"><img src="https://opengraph.githubassets.com/awesome/ranaroussi/yfinance" width="32%" alt="ranaroussi/yfinance: Popular unofficial Python library for downloading Yahoo Finance market data."></a>
+</p>
+
+- [EDGAR Full Text Search](https://www.sec.gov/edgar/search/) - Free SEC search across the full text of electronic filings since 2001.
+- [EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) - Free JSON APIs for company filing histories and XBRL financial data; no API key required.
+- [FRED](https://fred.stlouisfed.org/) - St. Louis Fed's free database of economic time series with charts, downloads and an API.
+- [Kenneth R. French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) - Free Fama-French factor returns and sorted portfolio data used in academic and quant research.
+- [Koyfin](https://www.koyfin.com/) - Market data, charting, screening and portfolio tools with a free sign-up tier.
+- [PitchBook](https://pitchbook.com/) - Paid database of VC, PE and M&A deals, funds, investors and valuations.
+- [Bloomberg Terminal](https://professional.bloomberg.com/products/bloomberg-terminal/) - Paid real-time market data, news, analytics and messaging workstation used across finance.
+- [Crunchbase](https://www.crunchbase.com/) - Paid private-company and funding database with a limited free tier.
+- [CB Insights](https://www.cbinsights.com/) - Paid market-intelligence platform on private companies, deals and emerging tech.
+- [Dealroom](https://dealroom.co/) - Paid startup, founder and funding database with ecosystem reports; widely used in Europe.
+- [Preqin](https://www.preqin.com/) - Paid alternative-assets data on funds, managers, LPs and performance; part of BlackRock.
 
 ## Contributing
 
