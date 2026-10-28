@@ -8,7 +8,7 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 26 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 28 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -21,6 +21,8 @@
 - [Financial Modeling & Valuation](#financial-modeling--valuation)
 - [Startup Fundamentals for Investors](#startup-fundamentals-for-investors)
 - [Data & Research Tools](#data--research-tools)
+- [AI for Investors](#ai-for-investors)
+- [Courses](#courses)
 
 ## Venture Capital
 
@@ -138,6 +140,39 @@
 - [CB Insights](https://www.cbinsights.com/) - Paid market-intelligence platform on private companies, deals and emerging tech.
 - [Dealroom](https://dealroom.co/) - Paid startup, founder and funding database with ecosystem reports; widely used in Europe.
 - [Preqin](https://www.preqin.com/) - Paid alternative-assets data on funds, managers, LPs and performance; part of BlackRock.
+
+## AI for Investors
+
+<p align="center"><sub><b>⭐ Start here</b></sub></p>
+
+<p align="center">
+	<a href="https://github.com/TauricResearch/TradingAgents"><img src="https://opengraph.githubassets.com/awesome/TauricResearch/TradingAgents" width="32%" alt="TauricResearch/TradingAgents: Multi-agent LLM framework that simulates analyst, researcher, trader and risk-manager roles."></a>
+	<a href="https://github.com/virattt/ai-hedge-fund"><img src="https://opengraph.githubassets.com/awesome/virattt/ai-hedge-fund" width="32%" alt="virattt/ai-hedge-fund: Educational proof of concept where LLM agents analyze stocks and propose trades; no real trading."></a>
+	<a href="https://github.com/virattt/dexter"><img src="https://opengraph.githubassets.com/awesome/virattt/dexter" width="32%" alt="virattt/dexter: Autonomous agent that plans, self-checks and runs financial research using real-time market data."></a>
+</p>
+
+- [AlphaSense](https://www.alpha-sense.com/) - Paid AI search across filings, transcripts, broker research and Tegus expert calls.
+- [Hebbia](https://www.hebbia.com/) - Paid AI platform that analyzes large document sets for investing, banking and legal teams.
+- [Rogo](https://rogo.com/) - Paid AI platform for banks and investors that automates research, decks and models.
+- [Claude for Financial Services](https://www.anthropic.com/news/claude-for-financial-services) - Paid enterprise offering with pre-built connectors to financial data providers for analysis work.
+- [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) - AI agent platform for financial analysis tasks such as equity research reports.
+- [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) - Financial LLMs and fine-tuning pipelines for sentiment, forecasting and analysis.
+- [RD-Agent](https://github.com/microsoft/RD-Agent) - Microsoft agent that automates data-driven R&D, including quant factor and model research.
+- [Awesome AI in Finance](https://github.com/georgezouq/awesome-ai-in-finance) - Curated list of LLMs, agents, strategies and tools applied to financial markets.
+
+## Courses
+
+- [Financial Markets (Yale)](https://www.coursera.org/learn/financial-markets-global) - Robert Shiller's free-to-enroll course on markets, risk, banking, insurance and behavioral finance.
+- [Introduction to Financial Accounting (Wharton)](https://www.coursera.org/learn/wharton-accounting) - Free-to-enroll course on reading balance sheets, income statements and cash flow statements.
+- [Introduction to Corporate Finance (Wharton)](https://www.coursera.org/learn/wharton-finance) - Free-to-enroll course on time value of money, interest rates, NPV and capital budgeting.
+- [Private Equity and Venture Capital (Bocconi)](https://www.coursera.org/learn/private-equity) - Free-to-enroll course on PE and VC fund structures, deal process, valuation and exits.
+- [Finance Theory I (MIT OpenCourseWare)](https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/) - Andrew Lo's MIT course on valuation, fixed income, equities, risk and CAPM with lecture videos.
+- [Investments (MIT OpenCourseWare)](https://ocw.mit.edu/courses/15-433-investments-spring-2003/) - MIT Sloan course on portfolio theory, CAPM, APT, fixed income and derivatives.
+- [Entrepreneurial Finance (MIT OpenCourseWare)](https://ocw.mit.edu/courses/15-431-entrepreneurial-finance-spring-2011/) - Antoinette Schoar's MIT course on financing start-ups, venture capital and deal structure.
+- [Topics in Mathematics with Applications in Finance (MIT OpenCourseWare)](https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/) - Lecture videos on probability, statistics, stochastic calculus and portfolio math from practitioners.
+- [Investment Management with Python and Machine Learning (EDHEC)](https://www.coursera.org/specializations/investment-management-python-machine-learning) - Coursera specialization on portfolio construction, factor models and machine learning in Python.
+- [Financial Engineering and Risk Management (Columbia)](https://www.coursera.org/specializations/financialengineering) - Coursera specialization on derivatives pricing, term structure models and risk management.
+- [NPTEL](https://nptel.ac.in/) - Free IIT and IISc video courses, including finance, accounting and portfolio management.
 
 ## Contributing
 
