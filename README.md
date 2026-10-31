@@ -8,7 +8,7 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 28 October 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 31 October 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -23,6 +23,7 @@
 - [Data & Research Tools](#data--research-tools)
 - [AI for Investors](#ai-for-investors)
 - [Courses](#courses)
+- [Certifications](#certifications)
 
 ## Venture Capital
 
@@ -173,6 +174,16 @@
 - [Investment Management with Python and Machine Learning (EDHEC)](https://www.coursera.org/specializations/investment-management-python-machine-learning) - Coursera specialization on portfolio construction, factor models and machine learning in Python.
 - [Financial Engineering and Risk Management (Columbia)](https://www.coursera.org/specializations/financialengineering) - Coursera specialization on derivatives pricing, term structure models and risk management.
 - [NPTEL](https://nptel.ac.in/) - Free IIT and IISc video courses, including finance, accounting and portfolio management.
+
+## Certifications
+
+- [CFA Program](https://www.cfainstitute.org/programs/cfa-program) - Paid three-level exam program covering investment analysis, valuation, portfolio management and ethics.
+- [FRM](https://www.garp.org/frm) - Paid two-part GARP certification in market, credit, operational and liquidity risk.
+- [CAIA Charter](https://caia.org/caia-charter/) - Paid two-level charter on private equity, hedge funds, real assets and other alternatives.
+- [Securities Industry Essentials (SIE) Exam](https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie) - Paid $100 FINRA entry exam on US securities basics; open to anyone 18+ without firm sponsorship.
+- [NISM Certifications](https://www.nism.ac.in/certifications/) - Paid exams from SEBI's institute that many Indian securities, research and fund roles require.
+- [CMT Program](https://cmtassociation.org/cmt-program/) - Paid three-level Chartered Market Technician program on technical analysis and market behavior.
+- [CQF](https://www.cqf.com/) - Paid six-month part-time online program in quantitative finance and machine learning.
 
 ## Contributing
 
