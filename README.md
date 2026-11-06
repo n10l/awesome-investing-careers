@@ -8,7 +8,7 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 3 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 6 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -24,6 +24,7 @@
 - [AI for Investors](#ai-for-investors)
 - [Courses](#courses)
 - [Certifications](#certifications)
+- [Fellowships & Student Programs](#fellowships--student-programs)
 
 ## Venture Capital
 
@@ -184,6 +185,16 @@
 - [NISM Certifications](https://www.nism.ac.in/certifications/) - Paid exams from SEBI's institute that many Indian securities, research and fund roles require.
 - [CMT Program](https://cmtassociation.org/cmt-program/) - Paid three-level Chartered Market Technician program on technical analysis and market behavior.
 - [CQF](https://www.cqf.com/) - Paid six-month part-time online program in quantitative finance and machine learning.
+
+## Fellowships & Student Programs
+
+- [Kauffman Fellows](https://www.kauffmanfellows.org/) - Paid two-year program and network for rising venture capitalists with a structured curriculum.
+- [Venture Capital Investment Competition (VCIC)](https://www.vcic.org/) - Student teams act as VCs, diligence real startups and pitch investments to real VC judges.
+- [Dorm Room Fund](https://dormroomfund.com/join) - Student-run fund where student partners source, diligence and invest in student founders.
+- [Contrary Venture Partners](https://contrary.com/partners) - Student venture partner program at top North American universities for scouting founders and talent.
+- [CFA Institute Research Challenge](https://www.cfainstitute.org/insights/events/research-challenge) - Annual global equity research competition where university teams write and defend a stock report.
+- [SEO Career](https://career.seo-usa.org/) - Internship and training program placing underrepresented students in finance and other careers.
+- [International Quant Championship](https://www.worldquant.com/brain/iqc/) - Annual WorldQuant BRAIN alpha competition with national rounds and global finals.
 
 ## Contributing
 
