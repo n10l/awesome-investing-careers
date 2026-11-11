@@ -8,7 +8,7 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 6 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 11 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -25,6 +25,7 @@
 - [Courses](#courses)
 - [Certifications](#certifications)
 - [Fellowships & Student Programs](#fellowships--student-programs)
+- [Newsletters](#newsletters)
 
 ## Venture Capital
 
@@ -195,6 +196,18 @@
 - [CFA Institute Research Challenge](https://www.cfainstitute.org/insights/events/research-challenge) - Annual global equity research competition where university teams write and defend a stock report.
 - [SEO Career](https://career.seo-usa.org/) - Internship and training program placing underrepresented students in finance and other careers.
 - [International Quant Championship](https://www.worldquant.com/brain/iqc/) - Annual WorldQuant BRAIN alpha competition with national rounds and global finals.
+
+## Newsletters
+
+- [Term Sheet](https://fortune.com/topic/term-sheet/) - Fortune's weekday newsletter on venture capital, private equity and deal-making.
+- [StrictlyVC](https://strictlyvc.com/) - Free daily newsletter covering VC funding, funds and people in Silicon Valley and beyond.
+- [Not Boring](https://www.notboring.co/) - Packy McCormick's long-form essays on tech strategy, company deep dives and venture.
+- [The Generalist](https://www.generalist.com/) - Mario Gabriele's deep company profiles and interviews with leading investors.
+- [Net Interest](https://www.netinterest.co/) - Marc Rubinstein's weekly analysis of banks, asset managers and the financial sector.
+- [The Diff](https://www.thediff.co/) - Byrne Hobart's newsletter on inflections in finance and technology.
+- [Stratechery](https://stratechery.com/) - Paid tech strategy analysis by Ben Thompson, with some free weekly articles.
+- [Benedict's Newsletter](https://www.ben-evans.com/newsletter) - Benedict Evans's weekly digest of what matters in tech and why.
+- [Crunchbase News](https://news.crunchbase.com/) - Data-driven reporting on startup funding, investors and private markets.
 
 ## Contributing
 
