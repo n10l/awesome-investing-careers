@@ -8,7 +8,7 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 11 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 14 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
