@@ -8,7 +8,7 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 14 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 17 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -26,6 +26,7 @@
 - [Certifications](#certifications)
 - [Fellowships & Student Programs](#fellowships--student-programs)
 - [Newsletters](#newsletters)
+- [Podcasts](#podcasts)
 
 ## Venture Capital
 
@@ -208,6 +209,19 @@
 - [Stratechery](https://stratechery.com/) - Paid tech strategy analysis by Ben Thompson, with some free weekly articles.
 - [Benedict's Newsletter](https://www.ben-evans.com/newsletter) - Benedict Evans's weekly digest of what matters in tech and why.
 - [Crunchbase News](https://news.crunchbase.com/) - Data-driven reporting on startup funding, investors and private markets.
+
+## Podcasts
+
+- [Invest Like the Best](https://colossus.com/series/invest-like-the-best/) - Patrick O'Shaughnessy's interviews with top investors, founders and operators.
+- [Acquired](https://www.acquired.fm/) - Multi-hour histories and strategy breakdowns of great companies.
+- [20VC](https://www.thetwentyminutevc.com/) - Harry Stebbings's interviews with venture capitalists and founders.
+- [Capital Allocators](https://www.capitalallocators.com/) - Ted Seides's conversations with CIOs, LPs and fund managers on institutional investing.
+- [Business Breakdowns](https://colossus.com/series/business-breakdowns/) - Single-company episodes on business models, economics and competitive position.
+- [BG2 Pod](https://www.bg2pod.com/) - Brad Gerstner and Bill Gurley on tech, markets, investing and capitalism.
+- [a16z Show](https://a16z.com/podcasts/a16z-show/) - Andreessen Horowitz's flagship show on technology, startups and the future.
+- [Flirting with Models](https://www.flirtingwithmodels.com/) - Corey Hoffstein's interviews with quantitative investors on systematic strategies.
+- [Top Traders Unplugged](https://www.toptradersunplugged.com/) - Long-running interviews and round tables on trend following, macro and systematic trading.
+- [Blume Podcasts](https://blume.vc/podcasts) - Indian VC Blume Ventures' podcasts on fundraising, product-market fit and exits in India.
 
 ## Contributing
 
