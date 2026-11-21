@@ -8,7 +8,7 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 17 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 21 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -27,6 +27,7 @@
 - [Fellowships & Student Programs](#fellowships--student-programs)
 - [Newsletters](#newsletters)
 - [Podcasts](#podcasts)
+- [Books](#books)
 
 ## Venture Capital
 
@@ -222,6 +223,22 @@
 - [Flirting with Models](https://www.flirtingwithmodels.com/) - Corey Hoffstein's interviews with quantitative investors on systematic strategies.
 - [Top Traders Unplugged](https://www.toptradersunplugged.com/) - Long-running interviews and round tables on trend following, macro and systematic trading.
 - [Blume Podcasts](https://blume.vc/podcasts) - Indian VC Blume Ventures' podcasts on fundraising, product-market fit and exits in India.
+
+## Books
+
+- [Venture Deals](https://www.wiley.com/en-us/Venture+Deals%3A+Be+Smarter+Than+Your+Lawyer+and+Venture+Capitalist%2C+4th+Edition-p-9781119594826) - Brad Feld and Jason Mendelson on term sheets, VC economics and negotiating financings.
+- [Secrets of Sand Hill Road](https://a16z.com/books/secrets-of-sand-hill-road/) - Scott Kupor's explanation of how VC funds raise money, make decisions and get paid.
+- [The Power Law](https://www.cfr.org/books/power-law) - Sebastian Mallaby's history of venture capital and the firms that shaped it.
+- [The Intelligent Investor](https://harpercollins.co.in/product/the-intelligent-investor/) - Benjamin Graham's classic on value investing, margin of safety and investor temperament.
+- [The Most Important Thing Illuminated](https://cup.columbia.edu/book/the-most-important-thing-illuminated/9780231162845/) - Howard Marks on risk, cycles and second-level thinking, annotated by leading investors.
+- [The Investing Mind](https://theinvestingmind.com/) - Michael Mauboussin on the ten attributes and processes behind successful investors.
+- [Expectations Investing](https://www.expectationsinvesting.com/) - Mauboussin and Rappaport on reading the expectations embedded in stock prices.
+- [Investment Banking: Valuation, LBOs, M&A, and IPOs](https://www.wiley.com/en-us/Investment+Banking%3A+Valuation%2C+LBOs%2C+M%26A%2C+and+IPOs%2C+3rd+Edition-p-9781119706182) - Rosenbaum and Pearl's technical guide to comps, DCF, LBO and M&A analysis.
+- [The Man Who Solved the Market](https://www.gregoryzuckerman.com/the-books/the-man-who-solved-the-market/) - Gregory Zuckerman's account of Jim Simons and the rise of Renaissance Technologies.
+- [Advances in Financial Machine Learning](https://www.wiley.com/en-us/Advances+in+Financial+Machine+Learning-p-9781119482086) - Marcos López de Prado on applying machine learning to financial data without overfitting.
+- [Principles](https://www.principles.com/) - Ray Dalio's rules for life, work and decision-making drawn from building Bridgewater Associates.
+- [High Growth Handbook](https://stripe.press/book/high-growth-handbook) - Elad Gil's playbook for scaling startups, with interviews with leading operators.
+- [Coffee Can Investing](https://www.penguin.co.in/book/coffee-can-investing/) - Saurabh Mukherjea and co-authors on long-term quality investing in Indian equities.
 
 ## Contributing
 
