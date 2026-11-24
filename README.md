@@ -8,7 +8,7 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 21 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 24 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -28,6 +28,7 @@
 - [Newsletters](#newsletters)
 - [Podcasts](#podcasts)
 - [Books](#books)
+- [Jobs & Communities](#jobs--communities)
 
 ## Venture Capital
 
@@ -239,6 +240,15 @@
 - [Principles](https://www.principles.com/) - Ray Dalio's rules for life, work and decision-making drawn from building Bridgewater Associates.
 - [High Growth Handbook](https://stripe.press/book/high-growth-handbook) - Elad Gil's playbook for scaling startups, with interviews with leading operators.
 - [Coffee Can Investing](https://www.penguin.co.in/book/coffee-can-investing/) - Saurabh Mukherjea and co-authors on long-term quality investing in Indian equities.
+
+## Jobs & Communities
+
+- [Wall Street Oasis](https://www.wallstreetoasis.com/) - Large finance careers forum with interview reports, salary data and firm reviews.
+- [eFinancialCareers](https://www.efinancialcareers.com/) - Job board and news site for banking, finance and financial technology roles.
+- [SumZero](https://sumzero.com/) - Buy-side community where professional investors share and rank research ideas.
+- [QuantConnect Community](https://www.quantconnect.com/forum) - Forum for algorithmic traders sharing strategies, research and LEAN engine help.
+- [Find a CFA Society](https://www.cfainstitute.org/membership/find-cfa-society) - Directory of local CFA societies that run networking events, programs and job boards.
+- [iimjobs](https://www.iimjobs.com/) - Indian job board for mid- and senior-level management, finance and consulting roles.
 
 ## Contributing
 
