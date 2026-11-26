@@ -8,7 +8,7 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 24 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 26 November 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -29,6 +29,7 @@
 - [Podcasts](#podcasts)
 - [Books](#books)
 - [Jobs & Communities](#jobs--communities)
+- [India](#india)
 
 ## Venture Capital
 
@@ -249,6 +250,22 @@
 - [QuantConnect Community](https://www.quantconnect.com/forum) - Forum for algorithmic traders sharing strategies, research and LEAN engine help.
 - [Find a CFA Society](https://www.cfainstitute.org/membership/find-cfa-society) - Directory of local CFA societies that run networking events, programs and job boards.
 - [iimjobs](https://www.iimjobs.com/) - Indian job board for mid- and senior-level management, finance and consulting roles.
+
+## India
+
+- [Zerodha Varsity](https://zerodha.com/varsity/) - Free, ad-free lessons on markets, fundamental and technical analysis, derivatives and personal finance.
+- [SEBI Investor Website](https://investor.sebi.gov.in/) - Regulator's investor education portal with guides on markets, products and investor protection.
+- [IVCA](https://www.ivca.in/) - Indian Venture and Alternate Capital Association, the industry body for VC, PE and AIFs.
+- [India Venture Capital Report 2026 (Bain & Company)](https://www.bain.com/insights/india-venture-capital-report-2026/) - Annual analysis of Indian venture and growth funding, sectors, exits and outlook.
+- [Indus Valley Report (Blume Ventures)](https://blume.vc/indus-valley-report) - Annual 150+ chart report on India's economy, consumers and startup ecosystem.
+- [Inc42](https://inc42.com/) - Indian tech and startup news with funding coverage and Datalabs research reports.
+- [Entrackr](https://entrackr.com/) - Indian startup funding news, exclusives and company financials coverage.
+- [YourStory](https://yourstory.com/) - Indian startup stories, funding news and founder interviews.
+- [Tracxn](https://tracxn.com/) - Paid private-company database tracking startups, funding rounds and acquirers, with free sign-up.
+- [Venture Intelligence](https://www.ventureintelligence.com/) - Paid database of private equity, venture capital and M&A deals in India.
+- [Screener.in](https://www.screener.in/) - Indian stock screener with 10 years of financials, custom queries and company documents.
+- [RBI DBIE](https://data.rbi.org.in/) - Reserve Bank of India's Database on Indian Economy with macro, banking and market series.
+- [Finshots](https://finshots.in/) - Free daily newsletter explaining Indian business and financial news in under three minutes.
 
 ## Contributing
 
