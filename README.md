@@ -270,6 +270,9 @@
 
 ## Related
 
+- [Awesome Venture Capital](https://github.com/n10l/awesome-venture-capital#readme) - VC firms, accelerators and their application deadlines.
+- [Awesome Startup Credits](https://github.com/n10l/awesome-startup-credits#readme) - Free credits and perks for startups.
+- [Awesome Latest](https://github.com/n10l/awesome-latest#readme) - What's trending in tech right now.
 - [Awesome Future Engineer](https://github.com/n10l/awesome-future-engineer#readme) - What engineering students should learn in the AI era.
 
 ## Contributing
