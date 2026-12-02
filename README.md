@@ -8,7 +8,7 @@
 
 > How people break into venture capital, private equity, hedge funds and public markets: guides, courses, tools and communities.
 
-<p align="center">Updated regularly · Last update 26 November 2026 · <a href="contributing.md">Add a resource</a></p>
+<p align="center">Updated regularly · Last update 2 December 2026 · <a href="contributing.md">Add a resource</a></p>
 
 ## Contents
 
@@ -30,6 +30,7 @@
 - [Books](#books)
 - [Jobs & Communities](#jobs--communities)
 - [India](#india)
+- [Related](#related)
 
 ## Venture Capital
 
@@ -266,6 +267,10 @@
 - [Screener.in](https://www.screener.in/) - Indian stock screener with 10 years of financials, custom queries and company documents.
 - [RBI DBIE](https://data.rbi.org.in/) - Reserve Bank of India's Database on Indian Economy with macro, banking and market series.
 - [Finshots](https://finshots.in/) - Free daily newsletter explaining Indian business and financial news in under three minutes.
+
+## Related
+
+- [Awesome Future Engineer](https://github.com/n10l/awesome-future-engineer#readme) - What engineering students should learn in the AI era.
 
 ## Contributing
 
